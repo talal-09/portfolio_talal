@@ -17,7 +17,7 @@ UI = {
         "stack": "Stack", "cert": "Certificate", "other_lang": "العربية", "other_lang_code": "ar",
         "other_page": "ar.html", "email_me": "Email me", "see_projects": "See the projects",
         "read_code": "Read the {name} code", "try_demo": "Try the {name} demo",
-        "coming_soon": "Coming soon", "coming_soon_caps": "COMING SOON", "watch": "Watch for it on GitHub",
+        "next": "Up next", "coming_soon": "Coming soon", "coming_soon_caps": "COMING SOON", "watch": "Watch for it on GitHub",
         "certificate": "Certificate", "or_find": "or find me on", "demos": "Demos", "demo": "{name} demo",
         "contact": "Contact", "email": "Email", "language": "Language",
         "collage_label": "Screens from SANAD and Masar, and the Introduction to Modern AI certificate",
@@ -32,7 +32,7 @@ UI = {
         "stack": "الأدوات", "cert": "الشهادة", "other_lang": "English", "other_lang_code": "en",
         "other_page": "index.html", "email_me": "راسلني", "see_projects": "شوف المشاريع",
         "read_code": "اقرأ كود {name}", "try_demo": "جرّب عرض {name}",
-        "coming_soon": "قريباً", "coming_soon_caps": "قريباً", "watch": "تابعه على GitHub",
+        "next": "الجديد", "coming_soon": "قريباً", "coming_soon_caps": "قريباً", "watch": "تابعه على GitHub",
         "certificate": "شهادة", "or_find": "أو تابعني على", "demos": "العروض", "demo": "عرض {name}",
         "contact": "تواصل", "email": "الإيميل", "language": "اللغة",
         "collage_label": "شاشات من سند ومسار، وشهادة مقدمة في الذكاء الاصطناعي الحديث",
@@ -207,7 +207,7 @@ def soon_section(c, lang, ui):
       <div class="section-head section-head--row">
         <h2 id="{cid}-h">{e(t(c, "heading", lang))} <span class="muted">{e(t(c, "tagline", lang))}</span></h2>{link_html}
       </div>
-      <div class="frame taw-stage" role="img" aria-label="{e(word_en)}, {e(word_ar)}, {e(ui["coming_soon"])}">
+      <div class="frame taw-stage" role="img" aria-label="{e(word_en)}, {e(word_ar)}, {e(t(c, "tag", lang) or ui["coming_soon"])}">
         <svg class="taw-svg" viewBox="0 0 1200 520" aria-hidden="true">
           <defs>
             <linearGradient id="taw-g-{cid}" x1="0" y1="0" x2="0" y2="1"><stop offset=".1" stop-color="#ffffff"/><stop offset=".62" stop-color="#dafa9c"/><stop offset="1" stop-color="#dafa9c" stop-opacity=".12"/></linearGradient>
@@ -217,7 +217,7 @@ def soon_section(c, lang, ui):
           <g class="taw-tag" transform="translate(600 446)">
             <rect x="-120" y="-24" width="240" height="48" rx="24"/>
             <circle cx="-88" cy="0" r="5"/>
-            <text x="12" y="6" text-anchor="middle">{e(ui["coming_soon_caps"])}</text>
+            <text x="12" y="6" text-anchor="middle">{e(t(c, "tag", lang) or ui["coming_soon_caps"])}</text>
           </g>
         </svg>
       </div>
@@ -307,8 +307,8 @@ def build(data, lang):
         cats.setdefault(t(p, "category", lang), []).append(
             f'<a href="#{e(p["id"])}">{e(t(p, "name", lang))}<span>{e(t(p, "menu_line", lang))}</span></a>')
     for c in soon:
-        cats.setdefault(ui["coming_soon"], []).append(
-            f'<a href="#{e(c["id"])}">{e(t(c, "name", lang))}<span>{e(ui["coming_soon"])}</span></a>')
+        cats.setdefault(ui["next"], []).append(
+            f'<a href="#{e(c["id"])}">{e(t(c, "name", lang))}<span>{e(t(c, "tag", lang) or ui["coming_soon"])}</span></a>')
     menu = "".join(
         f'            <div class="menu-col span-3">\n              <p class="t-label">{e(cat)}</p>\n              '
         + "\n              ".join(links) + "\n            </div>\n" for cat, links in cats.items())

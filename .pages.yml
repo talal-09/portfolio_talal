@@ -113,6 +113,8 @@ content:
           - { name: heading_ar, label: Heading (Arabic), type: string }
           - { name: tagline_en, label: Grey line after the heading (English), type: string }
           - { name: tagline_ar, label: Grey line after the heading (Arabic), type: string }
+          - { name: tag_en, label: "Badge (English, e.g. NEW or COMING SOON)", type: string }
+          - { name: tag_ar, label: "Badge (Arabic, e.g. جديد or قريباً)", type: string }
           - { name: link_url, label: Link (optional), type: string }
 
       - name: stack
