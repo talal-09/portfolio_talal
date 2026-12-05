@@ -5,12 +5,12 @@
     "name_ar": "طلال القحطاني",
     "title_en": "AI and full-stack projects by a third-year computer science student",
     "title_ar": "مشاريع ذكاء اصطناعي وتطوير ويب لطالب علوم حاسب",
-    "description_en": "Two working Django projects, one of them an AI review tool for lung CT scans. Built by a computer science student at King Khalid University.",
-    "description_ar": "مشروعان يعملان بـ Django، أحدهما أداة ذكاء اصطناعي لمراجعة أشعة CT للرئة. من طالب علوم حاسب في جامعة الملك خالد.",
+    "description_en": "Three working Django projects, including an AI review tool for lung CT scans and a course registration planner. Built by a computer science student at King Khalid University.",
+    "description_ar": "ثلاث مشاريع تعمل بـ Django، منها أداة ذكاء اصطناعي لمراجعة أشعة الرئة ومخطط لتسجيل المقررات. من طالب علوم حاسب في جامعة الملك خالد.",
     "share_title_en": "AI and full-stack projects",
     "share_title_ar": "مشاريع ذكاء اصطناعي وتطوير ويب",
-    "share_text_en": "SANAD and Masar: an AI review tool for lung CT scans and a workshop management platform, both built with Django.",
-    "share_text_ar": "سند ومسار: أداة ذكاء اصطناعي لمراجعة أشعة الرئة ومنصة لإدارة الورش، كلاهما مبني بـ Django.",
+    "share_text_en": "SANAD, Masar and TAWAZON: lung CT review with AI, workshop management, and course seat planning, all built with Django.",
+    "share_text_ar": "سند ومسار وتوازن: مراجعة أشعة الرئة بالذكاء الاصطناعي، وإدارة الورش، وتخطيط مقاعد المقررات، كلها مبنية بـ Django.",
     "footer_line_en": "Computer science student building Django apps and applied AI.",
     "footer_line_ar": "طالب علوم حاسب يبني تطبيقات Django وذكاء اصطناعي تطبيقي."
   },
@@ -127,22 +127,59 @@
       "details_image": "img/masar-showcase-en.png",
       "details_image_alt_en": "Masar's public page: every service journey in one clear workflow, with live work orders",
       "details_image_alt_ar": "صفحة مسار العامة: رحلة الخدمة كاملة في مسار عمل واحد"
-    }
-  ],
-  "coming_soon": [
+    },
     {
       "id": "tawazon",
+      "layout": "wide",
       "name_en": "TAWAZON",
       "name_ar": "توازن",
-      "heading_en": "Next project: TAWAZON.",
-      "heading_ar": "المشروع الجاي: توازن.",
-      "tagline_en": "In the lab now, coming soon.",
-      "tagline_ar": "قيد التطوير، قريباً.",
-      "tag_en": "NEW",
-      "tag_ar": "جديد",
-      "link_url": "https://github.com/talal-09"
+      "category_en": "Optimization",
+      "category_ar": "التحسين والتخطيط",
+      "menu_line_en": "New: seat planning for registration",
+      "menu_line_ar": "جديد: تخطيط مقاعد التسجيل",
+      "heading_en": "TAWAZON, a seat planner for university course registration",
+      "heading_ar": "توازن، مخطط مقاعد لتسجيل المقررات الجامعية",
+      "summary_en": "It reads every course request in a term, places them in sections with OR-Tools, and lets registration staff test extra seats, a new section or a moved lecture before applying it.",
+      "summary_ar": "يقرأ كل طلبات التسجيل في الفصل، ويوزّعها على الشعب بـ OR-Tools، ويخلّي موظفي التسجيل يجرّبون زيادة مقاعد أو شعبة جديدة أو نقل محاضرة قبل التطبيق.",
+      "facts": [],
+      "image": "img/tawazon-landing.png",
+      "image_ar": "",
+      "image_alt_en": "TAWAZON's overview: adding 8 seats to one section seats 7 more requests, 190 to 197 of 272",
+      "image_alt_ar": "الصفحة الرئيسية لتوازن: إضافة 8 مقاعد لشعبة واحدة تمنح 7 طلبات إضافية، من 190 إلى 197 من 272",
+      "code_url": "",
+      "demo_url": "",
+      "details_title_en": "Graduation needs come first",
+      "details_title_ar": "احتياج التخرج أولاً",
+      "details_text_en": "A CP-SAT solver seats courses required for graduation first, then students expected to graduate, then one course per student. It never books a time clash, breaks a credit cap or skips a prerequisite.",
+      "details_text_ar": "محلّل CP-SAT يقدّم المقررات المطلوبة للتخرج، ثم الطلاب المتوقع تخرجهم، ثم مقرر واحد لكل طالب. وما يسجّل تعارض مواعيد ولا يتجاوز حد الساعات ولا يتخطى متطلب سابق.",
+      "details_facts": [
+        {
+          "value": "+7",
+          "label_en": "requests seated by 8 extra seats in one section",
+          "label_ar": "طلبات أخذت مقعد بإضافة 8 مقاعد لشعبة واحدة"
+        },
+        {
+          "value": "4",
+          "label_en": "scenarios: baseline, more seats, new section, moved lecture",
+          "label_ar": "سيناريوهات: أساسي، زيادة مقاعد، شعبة جديدة، نقل موعد"
+        },
+        {
+          "value": "63",
+          "label_en": "automated tests, from permissions to apply and undo",
+          "label_ar": "اختبار آلي، من الصلاحيات إلى التطبيق والتراجع"
+        },
+        {
+          "value": "CSV",
+          "label_en": "import, export and a printable report for meetings",
+          "label_ar": "استيراد وتصدير وتقرير جاهز للطباعة"
+        }
+      ],
+      "details_image": "img/tawazon-demand.png",
+      "details_image_alt_en": "Demand against seats per course: red bars mark requests without a seat, largest gap first",
+      "details_image_alt_ar": "الطلب مقابل المقاعد لكل مقرر: الأحمر طلبات بلا مقعد، والعجز الأكبر أولاً"
     }
   ],
+  "coming_soon": [],
   "stack": {
     "heading_en": "My stack and my AI training.",
     "heading_ar": "أدواتي وتدريبي في الذكاء الاصطناعي.",
@@ -154,6 +191,7 @@
       "PyTorch",
       "MONAI",
       "pydicom",
+      "OR-Tools",
       "PostgreSQL",
       "SQLite",
       "JavaScript",

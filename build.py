@@ -82,6 +82,8 @@ HEAD_CSS = """  .ly-collage { container-type: inline-size; }
   .taw-tag circle { fill: #dafa9c; }
   .taw-tag text { font: 500 17px/1 var(--font-mono); letter-spacing: .12em; fill: #dafa9c; }
   @media (max-width: 639px) { .taw-stage { --ratio: 165%; } }
+  .frame--details { --ratio: 80%; }
+  @media (max-width: 639px) { .frame--details { --ratio: 130%; } }
   .facts { display: grid; gap: var(--s-3); margin: 0; padding: 0; list-style: none; }
   .facts li { display: flex; gap: var(--s-3); align-items: baseline; }
   .facts b { font: 500 var(--t-lead)/1 var(--font-display); color: var(--accent); min-width: 4.5ch; }
@@ -144,8 +146,11 @@ def split_section(p, lang, ui, first_split):
 """
 
 
-def wide_section(p, lang, ui):
+def wide_section(p, lang, ui, split_frame=True):
     pid, name = e(p["id"]), t(p, "name", lang)
+    # the kit allows one frame layout at most twice a page: later details frames use a plain frame
+    frame_cls = "frame frame--split" if split_frame else "frame frame--details"
+    frame_style = ""
     link = ""
     if p.get("demo_url"):
         link = f'            <a class="link" href="{e(p["demo_url"])}">{e(ui["try_demo"].format(name=name))}</a>\n'
@@ -186,7 +191,7 @@ def wide_section(p, lang, ui):
 {head}      <div class="grid">
         <div class="span-5 split-col">
 {title}{text}{facts_html(p.get("details_facts"), lang)}{code}        </div>
-        <div class="frame frame--split span-6 start-7">
+        <div class="{frame_cls} span-6 start-7"{frame_style}>
           <div class="stage stage--fade-br">
 {dshot}          </div>
         </div>
@@ -313,13 +318,14 @@ def build(data, lang):
         f'            <div class="menu-col span-3">\n              <p class="t-label">{e(cat)}</p>\n              '
         + "\n              ".join(links) + "\n            </div>\n" for cat, links in cats.items())
 
-    sections, first_split = "", True
+    sections, first_split, split_frames = "", True, 0
     for p in projects:
         if p.get("layout") == "wide":
-            sections += wide_section(p, lang, ui) + "\n"
+            sections += wide_section(p, lang, ui, split_frames < 2) + "\n"
         else:
             sections += split_section(p, lang, ui, first_split) + "\n"
             first_split = False
+        split_frames += 1
     for c in soon:
         sections += soon_section(c, lang, ui) + "\n"
     sections += stack_section(stack, certs, lang, ui)

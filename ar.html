@@ -5,10 +5,10 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>طلال القحطاني: مشاريع ذكاء اصطناعي وتطوير ويب لطالب علوم حاسب</title>
-<meta name="description" content="مشروعان يعملان بـ Django، أحدهما أداة ذكاء اصطناعي لمراجعة أشعة CT للرئة. من طالب علوم حاسب في جامعة الملك خالد.">
+<meta name="description" content="ثلاث مشاريع تعمل بـ Django، منها أداة ذكاء اصطناعي لمراجعة أشعة الرئة ومخطط لتسجيل المقررات. من طالب علوم حاسب في جامعة الملك خالد.">
 <meta property="og:type" content="website">
 <meta property="og:title" content="طلال القحطاني: مشاريع ذكاء اصطناعي وتطوير ويب">
-<meta property="og:description" content="سند ومسار: أداة ذكاء اصطناعي لمراجعة أشعة الرئة ومنصة لإدارة الورش، كلاهما مبني بـ Django.">
+<meta property="og:description" content="سند ومسار وتوازن: مراجعة أشعة الرئة بالذكاء الاصطناعي، وإدارة الورش، وتخطيط مقاعد المقررات، كلها مبنية بـ Django.">
 <meta property="og:image" content="https://portfolio-talal.onrender.com/share.jpg">
 <meta property="og:url" content="https://portfolio-talal.onrender.com/ar.html">
 <meta name="twitter:card" content="summary_large_image">
@@ -90,6 +90,8 @@
   .taw-tag circle { fill: #dafa9c; }
   .taw-tag text { font: 500 17px/1 var(--font-mono); letter-spacing: .12em; fill: #dafa9c; }
   @media (max-width: 639px) { .taw-stage { --ratio: 165%; } }
+  .frame--details { --ratio: 80%; }
+  @media (max-width: 639px) { .frame--details { --ratio: 130%; } }
   .facts { display: grid; gap: var(--s-3); margin: 0; padding: 0; list-style: none; }
   .facts li { display: flex; gap: var(--s-3); align-items: baseline; }
   .facts b { font: 500 var(--t-lead)/1 var(--font-display); color: var(--accent); min-width: 4.5ch; }
@@ -119,8 +121,8 @@
               <a href="#masar">مسار<span>إدارة الورش بـ Django</span></a>
             </div>
             <div class="menu-col span-3">
-              <p class="t-label">الجديد</p>
-              <a href="#tawazon">توازن<span>جديد</span></a>
+              <p class="t-label">التحسين والتخطيط</p>
+              <a href="#tawazon">توازن<span>جديد: تخطيط مقاعد التسجيل</span></a>
             </div>
           </div>
         </div>
@@ -228,25 +230,32 @@
     </div>
   </section>
 
-  <section class="section tawazon" id="tawazon" aria-labelledby="tawazon-h">
+  <section class="section g2" id="tawazon" aria-labelledby="tawazon-h">
     <div class="wrap">
-      <div class="section-head section-head--row">
-        <h2 id="tawazon-h">المشروع الجاي: توازن. <span class="muted">قيد التطوير، قريباً.</span></h2>
-        <a class="link" href="https://github.com/talal-09">تابعه على GitHub</a>
+      <div class="group">
+        <div class="grid">
+          <h2 id="tawazon-h" class="span-6">توازن، مخطط مقاعد لتسجيل المقررات الجامعية</h2>
+          <div class="span-6 start-7 stack-4">
+            <p class="muted">يقرأ كل طلبات التسجيل في الفصل، ويوزّعها على الشعب بـ OR-Tools، ويخلّي موظفي التسجيل يجرّبون زيادة مقاعد أو شعبة جديدة أو نقل محاضرة قبل التطبيق.</p>
+          </div>
+        </div>
+        <div class="frame frame--hero" style="margin-top: var(--s-5)">
+          <div class="stage stage--fade-b">
+            <div class="at-rise" style="--w: 1100px"><img class="shot shot--wide" src="img/tawazon-landing.png" alt="الصفحة الرئيسية لتوازن: إضافة 8 مقاعد لشعبة واحدة تمنح 7 طلبات إضافية، من 190 إلى 197 من 272"></div>
+          </div>
+        </div>
       </div>
-      <div class="frame taw-stage" role="img" aria-label="TAWAZON, توازن, جديد">
-        <svg class="taw-svg" viewBox="0 0 1200 520" aria-hidden="true">
-          <defs>
-            <linearGradient id="taw-g-tawazon" x1="0" y1="0" x2="0" y2="1"><stop offset=".1" stop-color="#ffffff"/><stop offset=".62" stop-color="#dafa9c"/><stop offset="1" stop-color="#dafa9c" stop-opacity=".12"/></linearGradient>
-          </defs>
-          <text class="taw-ar" x="1140" y="78" text-anchor="end">توازن</text>
-          <text class="taw-word" x="600" y="330" text-anchor="middle" fill="url(#taw-g-tawazon)" style="font-size: 250px">TAWAZON</text>
-          <g class="taw-tag" transform="translate(600 446)">
-            <rect x="-120" y="-24" width="240" height="48" rx="24"/>
-            <circle cx="-88" cy="0" r="5"/>
-            <text x="12" y="6" text-anchor="middle">جديد</text>
-          </g>
-        </svg>
+      <div class="grid">
+        <div class="span-5 split-col">
+          <h3>احتياج التخرج أولاً</h3>
+          <p>محلّل CP-SAT يقدّم المقررات المطلوبة للتخرج، ثم الطلاب المتوقع تخرجهم، ثم مقرر واحد لكل طالب. وما يسجّل تعارض مواعيد ولا يتجاوز حد الساعات ولا يتخطى متطلب سابق.</p>
+          <ul class="facts"><li><b>+7</b><span>طلبات أخذت مقعد بإضافة 8 مقاعد لشعبة واحدة</span></li><li><b>4</b><span>سيناريوهات: أساسي، زيادة مقاعد، شعبة جديدة، نقل موعد</span></li><li><b>63</b><span>اختبار آلي، من الصلاحيات إلى التطبيق والتراجع</span></li><li><b>CSV</b><span>استيراد وتصدير وتقرير جاهز للطباعة</span></li></ul>
+        </div>
+        <div class="frame frame--details span-6 start-7">
+          <div class="stage stage--fade-br">
+            <div class="at-corner" style="--ax:56px;--ay:56px"><img class="shot shot--tall" src="img/tawazon-demand.png" alt="الطلب مقابل المقاعد لكل مقرر: الأحمر طلبات بلا مقعد، والعجز الأكبر أولاً"></div>
+          </div>
+        </div>
       </div>
     </div>
   </section>
@@ -257,7 +266,7 @@
         <h2 id="stack-h">أدواتي وتدريبي في الذكاء الاصطناعي. <span class="muted">Python أولاً، واختبارات مع كل رفع.</span></h2>
       </div>
       <div data-moment="marquee-row" data-moment-opts='{"speed": 36}'>
-        <ul class="mo-mq__track"><li>Python</li><li>Django</li><li>PyTorch</li><li>MONAI</li><li>pydicom</li><li>PostgreSQL</li><li>SQLite</li><li>JavaScript</li><li>HTML and CSS</li><li>Java</li><li>GitHub Actions</li><li>Cloudinary</li></ul>
+        <ul class="mo-mq__track"><li>Python</li><li>Django</li><li>PyTorch</li><li>MONAI</li><li>pydicom</li><li>OR-Tools</li><li>PostgreSQL</li><li>SQLite</li><li>JavaScript</li><li>HTML and CSS</li><li>Java</li><li>GitHub Actions</li><li>Cloudinary</li></ul>
       </div>
       <div class="grid" id="study" style="margin-top: var(--s-7)">
         <div class="span-5 split-col">

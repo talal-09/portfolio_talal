@@ -5,10 +5,10 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Talal Alqahtani: AI and full-stack projects by a third-year computer science student</title>
-<meta name="description" content="Two working Django projects, one of them an AI review tool for lung CT scans. Built by a computer science student at King Khalid University.">
+<meta name="description" content="Three working Django projects, including an AI review tool for lung CT scans and a course registration planner. Built by a computer science student at King Khalid University.">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Talal Alqahtani: AI and full-stack projects">
-<meta property="og:description" content="SANAD and Masar: an AI review tool for lung CT scans and a workshop management platform, both built with Django.">
+<meta property="og:description" content="SANAD, Masar and TAWAZON: lung CT review with AI, workshop management, and course seat planning, all built with Django.">
 <meta property="og:image" content="https://portfolio-talal.onrender.com/share.jpg">
 <meta property="og:url" content="https://portfolio-talal.onrender.com/">
 <meta name="twitter:card" content="summary_large_image">
@@ -86,6 +86,8 @@
   .taw-tag circle { fill: #dafa9c; }
   .taw-tag text { font: 500 17px/1 var(--font-mono); letter-spacing: .12em; fill: #dafa9c; }
   @media (max-width: 639px) { .taw-stage { --ratio: 165%; } }
+  .frame--details { --ratio: 80%; }
+  @media (max-width: 639px) { .frame--details { --ratio: 130%; } }
   .facts { display: grid; gap: var(--s-3); margin: 0; padding: 0; list-style: none; }
   .facts li { display: flex; gap: var(--s-3); align-items: baseline; }
   .facts b { font: 500 var(--t-lead)/1 var(--font-display); color: var(--accent); min-width: 4.5ch; }
@@ -115,8 +117,8 @@
               <a href="#masar">Masar<span>Workshop management in Django</span></a>
             </div>
             <div class="menu-col span-3">
-              <p class="t-label">Up next</p>
-              <a href="#tawazon">TAWAZON<span>NEW</span></a>
+              <p class="t-label">Optimization</p>
+              <a href="#tawazon">TAWAZON<span>New: seat planning for registration</span></a>
             </div>
           </div>
         </div>
@@ -224,25 +226,32 @@
     </div>
   </section>
 
-  <section class="section tawazon" id="tawazon" aria-labelledby="tawazon-h">
+  <section class="section g2" id="tawazon" aria-labelledby="tawazon-h">
     <div class="wrap">
-      <div class="section-head section-head--row">
-        <h2 id="tawazon-h">Next project: TAWAZON. <span class="muted">In the lab now, coming soon.</span></h2>
-        <a class="link" href="https://github.com/talal-09">Watch for it on GitHub</a>
+      <div class="group">
+        <div class="grid">
+          <h2 id="tawazon-h" class="span-6">TAWAZON, a seat planner for university course registration</h2>
+          <div class="span-6 start-7 stack-4">
+            <p class="muted">It reads every course request in a term, places them in sections with OR-Tools, and lets registration staff test extra seats, a new section or a moved lecture before applying it.</p>
+          </div>
+        </div>
+        <div class="frame frame--hero" style="margin-top: var(--s-5)">
+          <div class="stage stage--fade-b">
+            <div class="at-rise" style="--w: 1100px"><img class="shot shot--wide" src="img/tawazon-landing.png" alt="TAWAZON&#x27;s overview: adding 8 seats to one section seats 7 more requests, 190 to 197 of 272"></div>
+          </div>
+        </div>
       </div>
-      <div class="frame taw-stage" role="img" aria-label="TAWAZON, توازن, NEW">
-        <svg class="taw-svg" viewBox="0 0 1200 520" aria-hidden="true">
-          <defs>
-            <linearGradient id="taw-g-tawazon" x1="0" y1="0" x2="0" y2="1"><stop offset=".1" stop-color="#ffffff"/><stop offset=".62" stop-color="#dafa9c"/><stop offset="1" stop-color="#dafa9c" stop-opacity=".12"/></linearGradient>
-          </defs>
-          <text class="taw-ar" x="1140" y="78" text-anchor="end">توازن</text>
-          <text class="taw-word" x="600" y="330" text-anchor="middle" fill="url(#taw-g-tawazon)" style="font-size: 250px">TAWAZON</text>
-          <g class="taw-tag" transform="translate(600 446)">
-            <rect x="-120" y="-24" width="240" height="48" rx="24"/>
-            <circle cx="-88" cy="0" r="5"/>
-            <text x="12" y="6" text-anchor="middle">NEW</text>
-          </g>
-        </svg>
+      <div class="grid">
+        <div class="span-5 split-col">
+          <h3>Graduation needs come first</h3>
+          <p>A CP-SAT solver seats courses required for graduation first, then students expected to graduate, then one course per student. It never books a time clash, breaks a credit cap or skips a prerequisite.</p>
+          <ul class="facts"><li><b>+7</b><span>requests seated by 8 extra seats in one section</span></li><li><b>4</b><span>scenarios: baseline, more seats, new section, moved lecture</span></li><li><b>63</b><span>automated tests, from permissions to apply and undo</span></li><li><b>CSV</b><span>import, export and a printable report for meetings</span></li></ul>
+        </div>
+        <div class="frame frame--details span-6 start-7">
+          <div class="stage stage--fade-br">
+            <div class="at-corner" style="--ax:56px;--ay:56px"><img class="shot shot--tall" src="img/tawazon-demand.png" alt="Demand against seats per course: red bars mark requests without a seat, largest gap first"></div>
+          </div>
+        </div>
       </div>
     </div>
   </section>
@@ -253,7 +262,7 @@
         <h2 id="stack-h">My stack and my AI training. <span class="muted">Python first, tests on every push.</span></h2>
       </div>
       <div data-moment="marquee-row" data-moment-opts='{"speed": 36}'>
-        <ul class="mo-mq__track"><li>Python</li><li>Django</li><li>PyTorch</li><li>MONAI</li><li>pydicom</li><li>PostgreSQL</li><li>SQLite</li><li>JavaScript</li><li>HTML and CSS</li><li>Java</li><li>GitHub Actions</li><li>Cloudinary</li></ul>
+        <ul class="mo-mq__track"><li>Python</li><li>Django</li><li>PyTorch</li><li>MONAI</li><li>pydicom</li><li>OR-Tools</li><li>PostgreSQL</li><li>SQLite</li><li>JavaScript</li><li>HTML and CSS</li><li>Java</li><li>GitHub Actions</li><li>Cloudinary</li></ul>
       </div>
       <div class="grid" id="study" style="margin-top: var(--s-7)">
         <div class="span-5 split-col">
