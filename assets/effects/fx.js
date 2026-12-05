@@ -1,5 +1,5 @@
 /*
-  fx.js - the taste-skill effects runtime. One ES module, no dependencies.
+  fx.js - the effects runtime. One ES module, no dependencies.
 
   An effect is a folder next to this file: <id>/effect.js + <id>/meta.json.
   effect.js:  export default { id, name, family, params, mount(el, { palette, params, seed }) }
