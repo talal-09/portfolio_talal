@@ -1,0 +1,151 @@
+# Pages CMS (https://pagescms.org): the admin page for this portfolio.
+# Every save commits content.json; Render then runs `python build.py` and publishes.
+media:
+  input: img
+  output: img
+
+content:
+  - name: portfolio
+    label: Portfolio
+    type: file
+    path: content.json
+    format: json
+    fields:
+      - name: site
+        label: Site
+        type: object
+        fields:
+          - { name: url, label: Site URL, type: string }
+          - { name: name_en, label: Name (English), type: string }
+          - { name: name_ar, label: Name (Arabic), type: string }
+          - { name: title_en, label: Browser tab title (English), type: string }
+          - { name: title_ar, label: Browser tab title (Arabic), type: string }
+          - { name: description_en, label: Search description (English), type: text }
+          - { name: description_ar, label: Search description (Arabic), type: text }
+          - { name: share_title_en, label: Share preview title (English), type: string }
+          - { name: share_title_ar, label: Share preview title (Arabic), type: string }
+          - { name: share_text_en, label: Share preview text (English), type: text }
+          - { name: share_text_ar, label: Share preview text (Arabic), type: text }
+          - { name: footer_line_en, label: Footer line (English), type: string }
+          - { name: footer_line_ar, label: Footer line (Arabic), type: string }
+
+      - name: contact
+        label: Contact
+        type: object
+        fields:
+          - { name: email, label: Email, type: string }
+          - { name: linkedin, label: LinkedIn URL, type: string }
+          - { name: github, label: GitHub URL, type: string }
+          - { name: heading_en, label: Closing heading (English), type: string }
+          - { name: heading_ar, label: Closing heading (Arabic), type: string }
+
+      - name: hero
+        label: Top of the page
+        type: object
+        fields:
+          - { name: title_en, label: Headline (English), type: string }
+          - { name: title_ar, label: Headline (Arabic), type: string }
+          - { name: lead_en, label: Intro (English), type: text }
+          - { name: lead_ar, label: Intro (Arabic), type: text }
+
+      - name: projects
+        label: Projects
+        type: object
+        list: true
+        fields:
+          - { name: id, label: "ID (lowercase, no spaces, e.g. sanad)", type: string, required: true }
+          - name: layout
+            label: Layout
+            type: select
+            options:
+              values:
+                - { value: split, label: "Split: text beside one screenshot (one screen)" }
+                - { value: wide, label: "Wide: big screenshot, optional details screen" }
+          - { name: name_en, label: Name (English), type: string, required: true }
+          - { name: name_ar, label: Name (Arabic), type: string }
+          - { name: category_en, label: Menu group (English), type: string }
+          - { name: category_ar, label: Menu group (Arabic), type: string }
+          - { name: menu_line_en, label: Menu line (English), type: string }
+          - { name: menu_line_ar, label: Menu line (Arabic), type: string }
+          - { name: heading_en, label: Heading (English), type: string }
+          - { name: heading_ar, label: Heading (Arabic), type: string }
+          - { name: summary_en, label: Summary (English), type: text }
+          - { name: summary_ar, label: Summary (Arabic), type: text }
+          - name: facts
+            label: Facts
+            type: object
+            list: true
+            fields:
+              - { name: value, label: Number or short value, type: string }
+              - { name: label_en, label: Label (English), type: string }
+              - { name: label_ar, label: Label (Arabic), type: string }
+          - { name: image, label: Screenshot, type: image }
+          - { name: image_ar, label: Screenshot for the Arabic page (optional), type: image }
+          - { name: image_alt_en, label: Screenshot description (English), type: string }
+          - { name: image_alt_ar, label: Screenshot description (Arabic), type: string }
+          - { name: code_url, label: Code link (GitHub), type: string }
+          - { name: demo_url, label: Demo link, type: string }
+          - { name: details_title_en, label: "Wide layout: details title (English)", type: string }
+          - { name: details_title_ar, label: "Wide layout: details title (Arabic)", type: string }
+          - { name: details_text_en, label: "Wide layout: details text (English)", type: text }
+          - { name: details_text_ar, label: "Wide layout: details text (Arabic)", type: text }
+          - name: details_facts
+            label: "Wide layout: details list"
+            type: object
+            list: true
+            fields:
+              - { name: value, label: Number or short value, type: string }
+              - { name: label_en, label: Label (English), type: string }
+              - { name: label_ar, label: Label (Arabic), type: string }
+          - { name: details_image, label: "Wide layout: second screenshot", type: image }
+          - { name: details_image_alt_en, label: "Wide layout: second screenshot description (English)", type: string }
+          - { name: details_image_alt_ar, label: "Wide layout: second screenshot description (Arabic)", type: string }
+
+      - name: coming_soon
+        label: Coming soon
+        type: object
+        list: true
+        fields:
+          - { name: id, label: "ID (lowercase, no spaces, e.g. tawazon)", type: string, required: true }
+          - { name: name_en, label: Name (English), type: string, required: true }
+          - { name: name_ar, label: Name (Arabic), type: string }
+          - { name: heading_en, label: Heading (English), type: string }
+          - { name: heading_ar, label: Heading (Arabic), type: string }
+          - { name: tagline_en, label: Grey line after the heading (English), type: string }
+          - { name: tagline_ar, label: Grey line after the heading (Arabic), type: string }
+          - { name: link_url, label: Link (optional), type: string }
+
+      - name: stack
+        label: Stack and study
+        type: object
+        fields:
+          - { name: heading_en, label: Heading (English), type: string }
+          - { name: heading_ar, label: Heading (Arabic), type: string }
+          - { name: subheading_en, label: Grey line (English), type: string }
+          - { name: subheading_ar, label: Grey line (Arabic), type: string }
+          - { name: tools, label: Tools, type: string, list: true }
+          - { name: study_title_en, label: Study title (English), type: string }
+          - { name: study_title_ar, label: Study title (Arabic), type: string }
+          - { name: study_text_en, label: Study text (English), type: text }
+          - { name: study_text_ar, label: Study text (Arabic), type: text }
+          - name: facts
+            label: Facts
+            type: object
+            list: true
+            fields:
+              - { name: value, label: Short value, type: string }
+              - { name: label_en, label: Label (English), type: string }
+              - { name: label_ar, label: Label (Arabic), type: string }
+
+      - name: certificates
+        label: Certificates
+        type: object
+        list: true
+        fields:
+          - { name: title, label: Course title, type: string, required: true }
+          - { name: issuer, label: Issuer, type: string }
+          - { name: offered_by_en, label: Offered by (English), type: string }
+          - { name: offered_by_ar, label: Offered by (Arabic), type: string }
+          - { name: date_en, label: Date line (English), type: string }
+          - { name: date_ar, label: Date line (Arabic), type: string }
+          - { name: url, label: Verification link (optional), type: string }

@@ -1,0 +1,196 @@
+{
+  "site": {
+    "url": "https://portfolio-talal.onrender.com/",
+    "name_en": "Talal Alqahtani",
+    "name_ar": "طلال القحطاني",
+    "title_en": "AI and full-stack projects by a third-year computer science student",
+    "title_ar": "مشاريع ذكاء اصطناعي وتطوير ويب لطالب علوم حاسب",
+    "description_en": "Two working Django projects, one of them an AI review tool for lung CT scans. Built by a computer science student at King Khalid University.",
+    "description_ar": "مشروعان يعملان بـ Django، أحدهما أداة ذكاء اصطناعي لمراجعة أشعة CT للرئة. من طالب علوم حاسب في جامعة الملك خالد.",
+    "share_title_en": "AI and full-stack projects",
+    "share_title_ar": "مشاريع ذكاء اصطناعي وتطوير ويب",
+    "share_text_en": "SANAD and Masar: an AI review tool for lung CT scans and a workshop management platform, both built with Django.",
+    "share_text_ar": "سند ومسار: أداة ذكاء اصطناعي لمراجعة أشعة الرئة ومنصة لإدارة الورش، كلاهما مبني بـ Django.",
+    "footer_line_en": "Computer science student building Django apps and applied AI.",
+    "footer_line_ar": "طالب علوم حاسب يبني تطبيقات Django وذكاء اصطناعي تطبيقي."
+  },
+  "contact": {
+    "email": "tntnt5555@gmail.com",
+    "linkedin": "https://www.linkedin.com/in/talal-alqahtani-650a04370",
+    "github": "https://github.com/talal-09",
+    "heading_en": "Email me about AI and web work",
+    "heading_ar": "راسلني عن مشاريع الذكاء الاصطناعي والويب"
+  },
+  "hero": {
+    "title_en": "AI and web projects by a CS student",
+    "title_ar": "مشاريع ذكاء اصطناعي وويب لطالب علوم حاسب",
+    "lead_en": "Third-year CS student. I build Django apps that ship with tests, and wired a MONAI model that found 97 of 102 lung nodules on a CT test set.",
+    "lead_ar": "طالب سنة ثالثة علوم حاسب. أبني تطبيقات Django مع اختباراتها، وربطت نموذج MONAI اكتشف 97 من 102 عقيدة رئوية في بيانات اختبار CT."
+  },
+  "projects": [
+    {
+      "id": "sanad",
+      "layout": "split",
+      "name_en": "SANAD",
+      "name_ar": "سند",
+      "category_en": "Applied AI",
+      "category_ar": "ذكاء اصطناعي تطبيقي",
+      "menu_line_en": "Lung CT review with MONAI",
+      "menu_line_ar": "مراجعة أشعة الرئة بـ MONAI",
+      "heading_en": "SANAD, an AI review tool for lung CT scans",
+      "heading_ar": "سند، أداة ذكاء اصطناعي لمراجعة أشعة الرئة",
+      "summary_en": "Upload a CT study and a pretrained MONAI model marks each possible nodule. The radiologist accepts, moves or rejects every mark, then SANAD plans the follow-up.",
+      "summary_ar": "ترفع دراسة CT فيحدد نموذج MONAI جاهز كل عقيدة محتملة. أخصائي الأشعة يقبل كل علامة أو يعدّلها أو يرفضها، ثم يرتّب سند خطة المتابعة.",
+      "facts": [
+        {
+          "value": "97/102",
+          "label_en": "nodules found on the LUNA16 test set",
+          "label_ar": "عقيدة اكتُشفت في بيانات اختبار LUNA16"
+        },
+        {
+          "value": "74",
+          "label_en": "automated tests, from access rules to uploads",
+          "label_ar": "اختبار آلي، من الصلاحيات إلى رفع الملفات"
+        },
+        {
+          "value": "AR/EN",
+          "label_en": "Arabic-first screens around a pretrained model, for research only",
+          "label_ar": "واجهة عربية حول نموذج جاهز، للبحث والتعليم فقط"
+        }
+      ],
+      "image": "img/sanad-english.png",
+      "image_ar": "",
+      "image_alt_en": "SANAD's review screen: a CT slice with a 9.4 mm finding and Accept, Adjust and Reject buttons",
+      "image_alt_ar": "شاشة المراجعة في سند: شريحة CT عليها عقيدة 9.4 مم وأزرار قبول وتعديل ورفض",
+      "code_url": "https://github.com/talal-09/SANAD",
+      "demo_url": "https://talal-09.github.io/SANAD/",
+      "details_title_en": "",
+      "details_title_ar": "",
+      "details_text_en": "",
+      "details_text_ar": "",
+      "details_facts": [],
+      "details_image": "",
+      "details_image_alt_en": "",
+      "details_image_alt_ar": ""
+    },
+    {
+      "id": "masar",
+      "layout": "wide",
+      "name_en": "Masar",
+      "name_ar": "مسار",
+      "category_en": "Full stack",
+      "category_ar": "تطوير متكامل",
+      "menu_line_en": "Workshop management in Django",
+      "menu_line_ar": "إدارة الورش بـ Django",
+      "heading_en": "Masar, a workshop platform from booking to invoice",
+      "heading_ar": "مسار، منصة للورش من الحجز إلى الفاتورة",
+      "summary_en": "A customer books a branch and a time, the team inspects the car and sends a quote, and stock and invoices update in the same step.",
+      "summary_ar": "العميل يحجز الفرع والموعد، والفريق يفحص السيارة ويرسل عرض السعر، والمخزون والفاتورة يتحدثون في نفس الخطوة.",
+      "facts": [],
+      "image": "img/masar-center-dashboard-en.png",
+      "image_ar": "img/masar-center-dashboard-ar.png",
+      "image_alt_en": "Masar's management dashboard with work orders by status and two Riyadh branches",
+      "image_alt_ar": "لوحة إدارة مسار تعرض أوامر العمل حسب الحالة وفرعين في الرياض",
+      "code_url": "https://github.com/talal-09/masar",
+      "demo_url": "https://talal-09.github.io/masar/",
+      "details_title_en": "Seven Django apps, one workflow",
+      "details_title_ar": "سبعة تطبيقات Django في مسار عمل واحد",
+      "details_text_en": "A customer portal and a back office share one database, so a quote the customer approves moves the work order, the stock and the invoice together.",
+      "details_text_ar": "بوابة العميل ولوحة الإدارة على قاعدة بيانات واحدة، فلما يوافق العميل على العرض يتحرك أمر العمل والمخزون والفاتورة مع بعض.",
+      "details_facts": [
+        {
+          "value": "01",
+          "label_en": "Bookings that respect each branch's capacity",
+          "label_ar": "حجوزات تراعي طاقة كل فرع"
+        },
+        {
+          "value": "02",
+          "label_en": "Work orders from request to delivery",
+          "label_ar": "أوامر عمل من الطلب إلى التسليم"
+        },
+        {
+          "value": "03",
+          "label_en": "Parts stock tracked per branch",
+          "label_ar": "مخزون قطع الغيار لكل فرع"
+        },
+        {
+          "value": "04",
+          "label_en": "Quotes, invoices, payments and CSV reports",
+          "label_ar": "عروض أسعار وفواتير ومدفوعات وتقارير CSV"
+        },
+        {
+          "value": "64",
+          "label_en": "automated tests run on every push",
+          "label_ar": "اختبار آلي يشتغل مع كل رفع للكود"
+        }
+      ],
+      "details_image": "img/masar-showcase-en.png",
+      "details_image_alt_en": "Masar's public page: every service journey in one clear workflow, with live work orders",
+      "details_image_alt_ar": "صفحة مسار العامة: رحلة الخدمة كاملة في مسار عمل واحد"
+    }
+  ],
+  "coming_soon": [
+    {
+      "id": "tawazon",
+      "name_en": "TAWAZON",
+      "name_ar": "توازن",
+      "heading_en": "Next project: TAWAZON.",
+      "heading_ar": "المشروع الجاي: توازن.",
+      "tagline_en": "In the lab now, coming soon.",
+      "tagline_ar": "قيد التطوير، قريباً.",
+      "link_url": "https://github.com/talal-09"
+    }
+  ],
+  "stack": {
+    "heading_en": "My stack and my AI training.",
+    "heading_ar": "أدواتي وتدريبي في الذكاء الاصطناعي.",
+    "subheading_en": "Python first, tests on every push.",
+    "subheading_ar": "Python أولاً، واختبارات مع كل رفع.",
+    "tools": [
+      "Python",
+      "Django",
+      "PyTorch",
+      "MONAI",
+      "pydicom",
+      "PostgreSQL",
+      "SQLite",
+      "JavaScript",
+      "HTML and CSS",
+      "Java",
+      "GitHub Actions",
+      "Cloudinary"
+    ],
+    "study_title_en": "Third year of computer science at King Khalid University",
+    "study_title_ar": "السنة الثالثة في علوم الحاسب بجامعة الملك خالد",
+    "study_text_en": "I study computer science with a focus on AI, and I learn by shipping projects people can open and run.",
+    "study_text_ar": "أدرس علوم الحاسب بتركيز على الذكاء الاصطناعي، وأتعلم ببناء مشاريع حقيقية يقدر أي أحد يفتحها ويشغّلها.",
+    "facts": [
+      {
+        "value": "CSRF",
+        "label_en": "Sign-in throttling and role checks in both projects",
+        "label_ar": "حماية تسجيل الدخول والصلاحيات في المشروعين"
+      },
+      {
+        "value": "CI",
+        "label_en": "Django test suites on GitHub Actions",
+        "label_ar": "اختبارات Django على GitHub Actions"
+      },
+      {
+        "value": "AR/EN",
+        "label_en": "Arabic and English interfaces",
+        "label_ar": "واجهات بالعربي والإنجليزي"
+      }
+    ]
+  },
+  "certificates": [
+    {
+      "title": "Introduction to Modern AI",
+      "issuer": "Cisco Networking Academy",
+      "offered_by_en": "Offered by King Khalid University",
+      "offered_by_ar": "مقدمة من جامعة الملك خالد",
+      "date_en": "Completed 18 February 2025",
+      "date_ar": "أُنجزت في 18 فبراير 2025",
+      "url": ""
+    }
+  ]
+}
